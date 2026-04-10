@@ -1,0 +1,19 @@
+.env
+.env.local
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+.vscode
+.idea
+.env.example
+
+# Backend
+backend/node_modules
+backend/.env
+
+# Frontend
+frontend/node_modules
+frontend/dist
+frontend/.env
